@@ -6,10 +6,10 @@ requests and saves only encrypted vault data in browser local storage.
 
 ## Important: demo only
 
-Do not enter real passwords or sensitive information. GitHub Pages project
-sites share an origin with other pages under the same account, so another page
-on that origin could access browser storage and interact with WebAuthn. Use a
-separately hosted, unique-origin site for any real data.
+Do not enter real passwords or sensitive information. This public demo is not
+independently security-reviewed; another page sharing the hosting origin could
+access browser storage and interact with WebAuthn. Use a separately hosted,
+unique-origin site for any real data.
 
 Biometric-only verification is not guaranteed; the device may use a PIN. The
 browser and authenticator must support WebAuthn's PRF extension. Clearing this
